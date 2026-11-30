@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T03:00:01.155002-05:00",
+  "fetched_at": "2026-11-30T18:00:02.011402-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -248,7 +248,7 @@
         "key": "dsa_carveout",
         "label": "DSA carveout\n(+Casar)",
         "n": 7,
-        "raw_mean": 16.11,
+        "raw_mean": 16.12,
         "raw_median": 15.89,
         "adj_edge": 1.31,
         "adj_mean": 16.19,
@@ -257,7 +257,7 @@
           4.46
         ],
         "ci95_mean": [
-          12.86,
+          12.87,
           19.34
         ]
       },
@@ -305,11 +305,11 @@
         "adj_mean": 14.54,
         "ci95_edge": [
           -1.92,
-          1.13
+          1.14
         ],
         "ci95_mean": [
           12.96,
-          16.02
+          16.03
         ]
       },
       {
@@ -317,15 +317,15 @@
         "label": "CPC-only\n(ex-New Dem)",
         "n": 45,
         "raw_mean": 15.67,
-        "raw_median": 13.83,
-        "adj_edge": -0.69,
+        "raw_median": 13.85,
+        "adj_edge": -0.68,
         "adj_mean": 14.2,
         "ci95_edge": [
           -2.48,
-          1.36
+          1.37
         ],
         "ci95_mean": [
-          12.4,
+          12.41,
           16.25
         ]
       }
@@ -336,7 +336,7 @@
     "label": "DSA 2026 Endorsed (n=6)",
     "n": 6,
     "raw_mean": 16.98,
-    "raw_median": 16.35,
+    "raw_median": 16.34,
     "adj_edge": 1.8,
     "adj_mean": 16.68,
     "ci95_edge": [
@@ -425,8 +425,8 @@
       "state": "MI",
       "candidate": "Abdul El-Sayed",
       "early": -1.4,
-      "live": -1.62,
-      "delta": -0.22,
+      "live": -1.59,
+      "delta": -0.19,
       "is_prog": true
     },
     {
@@ -465,8 +465,8 @@
       "state": "ME",
       "candidate": "Troy Jackson",
       "early": -9.8,
-      "live": -9.66,
-      "delta": 0.14,
+      "live": -10.23,
+      "delta": -0.43,
       "is_prog": true
     }
   ],
@@ -483,7 +483,7 @@
       "quadrant": "Mainstream / Cross-Partisan Populist",
       "n_statewide": 15,
       "nov7_mean": 3.53,
-      "live_mean": 4.1,
+      "live_mean": 4.06,
       "nov7_beat_pct": 86.7,
       "live_beat_pct": 93.3
     },
@@ -491,7 +491,7 @@
       "quadrant": "Rhetorical Pivoter (Prog Record -> Mod/Affordability Rhetoric)",
       "n_statewide": 7,
       "nov7_mean": -3.93,
-      "live_mean": -3.26,
+      "live_mean": -3.34,
       "nov7_beat_pct": 0.0,
       "live_beat_pct": 14.3
     },
@@ -515,11 +515,11 @@
     },
     "live": {
       "n": 36,
-      "r2": 0.447,
-      "record_beta": 2.932,
-      "record_p": 0.0049,
-      "pivot_beta": -1.32,
-      "pivot_p": 0.5306
+      "r2": 0.443,
+      "record_beta": 2.951,
+      "record_p": 0.005,
+      "pivot_beta": -1.327,
+      "pivot_p": 0.5293
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T03:00:01.155002-05:00",
+  "fetched_at": "2026-11-30T18:00:02.011402-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -198,19 +198,6 @@
         }
       },
       {
-        "fips": "51107",
-        "county_label": "Loudoun, VA (World #1 Data Center Hub)",
-        "state": "VA",
-        "actual_top26_shift_pts": 21.92,
-        "expected_demographic_state_shift_pts": 16.85,
-        "residual_overperformance_pts": 5.07,
-        "demographics": {
-          "hisp_pct": 13.9,
-          "blk_pct": 8.1,
-          "ba_pct": 61.3
-        }
-      },
-      {
         "fips": "13097",
         "county_label": "Douglas, GA (Atlanta West DC cluster)",
         "state": "GA",
@@ -221,6 +208,19 @@
           "hisp_pct": 10.2,
           "blk_pct": 49.7,
           "ba_pct": 28.2
+        }
+      },
+      {
+        "fips": "51107",
+        "county_label": "Loudoun, VA (World #1 Data Center Hub)",
+        "state": "VA",
+        "actual_top26_shift_pts": 21.92,
+        "expected_demographic_state_shift_pts": 16.86,
+        "residual_overperformance_pts": 5.06,
+        "demographics": {
+          "hisp_pct": 13.9,
+          "blk_pct": 8.1,
+          "ba_pct": 61.3
         }
       },
       {
@@ -332,8 +332,8 @@
         "county_label": "Culpeper, VA (Culpeper Tech Zone)",
         "state": "VA",
         "actual_top26_shift_pts": 16.85,
-        "expected_demographic_state_shift_pts": 17.21,
-        "residual_overperformance_pts": -0.36,
+        "expected_demographic_state_shift_pts": 17.22,
+        "residual_overperformance_pts": -0.37,
         "demographics": {
           "hisp_pct": 11.6,
           "blk_pct": 14.6,
@@ -413,7 +413,7 @@
           "n": 2240,
           "mean": 14.42,
           "median": 14.96,
-          "stdev": 8.01,
+          "stdev": 8.02,
           "pct_shifting_dem": 96.9
         },
         "us_house_2024_to_2026": {
@@ -426,8 +426,8 @@
         "governor_2024_to_2026": {
           "n": 2150,
           "mean": 12.18,
-          "median": 11.5,
-          "stdev": 10.56,
+          "median": 11.51,
+          "stdev": 10.57,
           "pct_shifting_dem": 90.9
         },
         "attorney_general_2024_to_2026": {
@@ -589,7 +589,7 @@
         },
         "us_house_2024_to_2026": {
           "n": 364,
-          "mean": 6.42,
+          "mean": 6.41,
           "median": 5.85,
           "stdev": 7.27,
           "pct_shifting_dem": 82.1
@@ -605,7 +605,7 @@
           "n": 302,
           "mean": 9.44,
           "median": 9.59,
-          "stdev": 6.67,
+          "stdev": 6.68,
           "pct_shifting_dem": 95.0
         }
       }
@@ -639,21 +639,21 @@
         },
         "us_senate_2024_to_2026": {
           "n": 697,
-          "mean": 12.91,
+          "mean": 12.9,
           "median": 14.06,
-          "stdev": 6.85,
+          "stdev": 6.86,
           "pct_shifting_dem": 97.3
         },
         "us_house_2024_to_2026": {
           "n": 1050,
           "mean": 11.46,
-          "median": 11.11,
+          "median": 11.12,
           "stdev": 6.95,
           "pct_shifting_dem": 96.4
         },
         "governor_2024_to_2026": {
           "n": 648,
-          "mean": 12.63,
+          "mean": 12.62,
           "median": 11.36,
           "stdev": 10.66,
           "pct_shifting_dem": 89.7
@@ -712,13 +712,13 @@
           "n": 124,
           "mean": 8.02,
           "median": 8.28,
-          "stdev": 12.98,
+          "stdev": 12.97,
           "pct_shifting_dem": 85.5
         },
         "attorney_general_2024_to_2026": {
           "n": 108,
           "mean": 7.9,
-          "median": 6.86,
+          "median": 6.87,
           "stdev": 5.67,
           "pct_shifting_dem": 95.4
         }
@@ -843,7 +843,7 @@
     "county_correlations": {
       "us_senate_vs_state_ag_shift": {
         "n_counties": 1353,
-        "pearson_r": 0.8652
+        "pearson_r": 0.8651
       },
       "us_house_vs_state_ag_shift": {
         "n_counties": 1801,
@@ -851,7 +851,7 @@
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,
-        "pearson_r": 0.6488
+        "pearson_r": 0.6486
       }
     },
     "statewide_downballot_executive_races": {

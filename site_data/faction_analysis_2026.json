@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T03:00:01.155002-05:00",
+  "fetched_at": "2026-11-30T18:00:02.011402-05:00",
   "house_caucus_comparison_morris_benchmark": {
     "party_average_swing_vs_harris_2024": 14.3,
     "groups": [
@@ -143,20 +143,20 @@
       "eevp": 99
     },
     "ME": {
-      "senate_margin": 6.22,
+      "senate_margin": 5.71,
       "pres_2024_margin": 6.94,
-      "senate_shift_vs_2024": -0.72,
-      "state_house_mean_shift": 8.94,
-      "senate_minus_house_shift": -9.66,
-      "eevp": 98.85
+      "senate_shift_vs_2024": -1.23,
+      "state_house_mean_shift": 9.0,
+      "senate_minus_house_shift": -10.23,
+      "eevp": 100
     },
     "MI": {
-      "senate_margin": 7.08,
+      "senate_margin": 7.12,
       "pres_2024_margin": -1.41,
-      "senate_shift_vs_2024": 8.49,
-      "state_house_mean_shift": 10.11,
-      "senate_minus_house_shift": -1.62,
-      "eevp": 99
+      "senate_shift_vs_2024": 8.53,
+      "state_house_mean_shift": 10.12,
+      "senate_minus_house_shift": -1.59,
+      "eevp": 100
     },
     "AL": {
       "senate_margin": -9.48,
@@ -276,7 +276,7 @@
       "senate_shift_vs_2024": 14.53,
       "state_house_mean_shift": 12.76,
       "senate_minus_house_shift": 1.77,
-      "eevp": 99
+      "eevp": 100
     },
     "IL": {
       "senate_margin": 25.73,
@@ -338,24 +338,24 @@
   "same_ballot_statewide_live": {
     "MI": {
       "senate": {
-        "margin": 7.08,
-        "shift_24": 8.49,
-        "eevp": 99
+        "margin": 7.12,
+        "shift_24": 8.53,
+        "eevp": 100
       },
       "governor": {
-        "margin": 10.83,
-        "shift_24": 12.24,
-        "eevp": 99
+        "margin": 10.86,
+        "shift_24": 12.27,
+        "eevp": 100
       },
       "attorney_general": {
-        "margin": 7.81,
-        "shift_24": 9.22,
-        "eevp": 99
+        "margin": 7.84,
+        "shift_24": 9.25,
+        "eevp": 100
       },
       "secretary_of_state": {
-        "margin": 10.24,
-        "shift_24": 11.65,
-        "eevp": 99
+        "margin": 10.27,
+        "shift_24": 11.68,
+        "eevp": 100
       },
       "auditor": null
     },
@@ -388,14 +388,14 @@
     },
     "ME": {
       "senate": {
-        "margin": 6.22,
-        "shift_24": -0.72,
-        "eevp": 98.85
+        "margin": 5.71,
+        "shift_24": -1.23,
+        "eevp": 100
       },
       "governor": {
-        "margin": 16.97,
-        "shift_24": 10.03,
-        "eevp": 98.85
+        "margin": 16.42,
+        "shift_24": 9.48,
+        "eevp": 100
       },
       "attorney_general": null,
       "secretary_of_state": null,
