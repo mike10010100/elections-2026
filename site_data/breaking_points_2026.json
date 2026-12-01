@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T17:00:01.865669-05:00",
+  "fetched_at": "2026-12-01T18:00:01.783142-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -418,7 +418,7 @@
         },
         "us_house_2024_to_2026": {
           "n": 3099,
-          "mean": 11.87,
+          "mean": 11.86,
           "median": 11.38,
           "stdev": 7.65,
           "pct_shifting_dem": 96.3
@@ -647,7 +647,7 @@
         "us_house_2024_to_2026": {
           "n": 1050,
           "mean": 11.46,
-          "median": 11.12,
+          "median": 11.11,
           "stdev": 6.95,
           "pct_shifting_dem": 96.4
         },
@@ -661,7 +661,7 @@
         "attorney_general_2024_to_2026": {
           "n": 492,
           "mean": 7.55,
-          "median": 7.22,
+          "median": 7.24,
           "stdev": 5.18,
           "pct_shifting_dem": 94.9
         }
@@ -847,7 +847,7 @@
       },
       "us_house_vs_state_ag_shift": {
         "n_counties": 1801,
-        "pearson_r": 0.7003
+        "pearson_r": 0.7004
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T17:00:01.865669-05:00",
+  "fetched_at": "2026-12-01T18:00:01.783142-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -217,9 +217,9 @@
         "raw_mean": 19.12,
         "raw_median": 15.87,
         "adj_edge": 1.72,
-        "adj_mean": 16.61,
+        "adj_mean": 16.6,
         "ci95_edge": [
-          -0.23,
+          -0.24,
           4.23
         ],
         "ci95_mean": [
@@ -237,7 +237,7 @@
         "adj_mean": 16.06,
         "ci95_edge": [
           -0.56,
-          3.56
+          3.57
         ],
         "ci95_mean": [
           14.32,
@@ -258,14 +258,14 @@
         ],
         "ci95_mean": [
           12.86,
-          19.34
+          19.33
         ]
       },
       {
         "key": "new_dems",
         "label": "New Dems",
         "n": 149,
-        "raw_mean": 16.34,
+        "raw_mean": 16.33,
         "raw_median": 14.99,
         "adj_edge": 0.7,
         "adj_mean": 15.58,
@@ -302,7 +302,7 @@
         "raw_mean": 15.7,
         "raw_median": 14.12,
         "adj_edge": -0.35,
-        "adj_mean": 14.54,
+        "adj_mean": 14.53,
         "ci95_edge": [
           -1.92,
           1.14
@@ -316,9 +316,9 @@
         "key": "cpc_only",
         "label": "CPC-only\n(ex-New Dem)",
         "n": 45,
-        "raw_mean": 15.67,
+        "raw_mean": 15.66,
         "raw_median": 13.85,
-        "adj_edge": -0.68,
+        "adj_edge": -0.69,
         "adj_mean": 14.2,
         "ci95_edge": [
           -2.49,
@@ -337,15 +337,15 @@
     "n": 6,
     "raw_mean": 16.98,
     "raw_median": 16.34,
-    "adj_edge": 1.8,
+    "adj_edge": 1.79,
     "adj_mean": 16.68,
     "ci95_edge": [
       -1.91,
-      5.36
+      5.35
     ],
     "ci95_mean": [
       12.97,
-      20.25
+      20.24
     ]
   },
   "senate_nov4_vs_live": [
