@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T20:00:01.829767-05:00",
+  "fetched_at": "2026-12-01T10:00:01.078534-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -461,7 +461,7 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 104,
-          "mean": 27.89,
+          "mean": 27.9,
           "median": 25.58,
           "stdev": 10.97,
           "pct_shifting_dem": 100.0
@@ -482,7 +482,7 @@
         },
         "governor_2024_to_2026": {
           "n": 101,
-          "mean": 23.29,
+          "mean": 23.3,
           "median": 22.34,
           "stdev": 10.75,
           "pct_shifting_dem": 100.0
@@ -491,7 +491,7 @@
           "n": 101,
           "mean": 24.54,
           "median": 22.09,
-          "stdev": 10.83,
+          "stdev": 10.82,
           "pct_shifting_dem": 100.0
         }
       }
@@ -872,7 +872,7 @@
       "Treasurer": {
         "n": 21,
         "mean": 10.53,
-        "median": 11.34,
+        "median": 11.32,
         "stdev": 5.25,
         "pct_shifting_dem": 95.2
       },
@@ -900,7 +900,7 @@
       "Controller": {
         "n": 3,
         "mean": 9.77,
-        "median": 11.04,
+        "median": 11.02,
         "stdev": 5.08,
         "pct_shifting_dem": 100.0
       },

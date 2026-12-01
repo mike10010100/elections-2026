@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T20:00:01.829767-05:00",
+  "fetched_at": "2026-12-01T10:00:01.078534-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -214,34 +214,34 @@
         "key": "blue_dogs",
         "label": "Blue Dogs",
         "n": 31,
-        "raw_mean": 19.11,
+        "raw_mean": 19.12,
         "raw_median": 15.87,
-        "adj_edge": 1.71,
-        "adj_mean": 16.59,
+        "adj_edge": 1.72,
+        "adj_mean": 16.61,
         "ci95_edge": [
-          -0.24,
-          4.22
+          -0.23,
+          4.23
         ],
         "ci95_mean": [
-          14.64,
-          19.1
+          14.65,
+          19.11
         ]
       },
       {
         "key": "blue_dogs_ex_tx",
         "label": "Blue Dogs\nex-TX-15/28",
         "n": 29,
-        "raw_mean": 17.36,
+        "raw_mean": 17.37,
         "raw_median": 15.76,
-        "adj_edge": 1.17,
-        "adj_mean": 16.05,
+        "adj_edge": 1.18,
+        "adj_mean": 16.06,
         "ci95_edge": [
           -0.56,
           3.56
         ],
         "ci95_mean": [
           14.32,
-          18.44
+          18.45
         ]
       },
       {
@@ -254,10 +254,10 @@
         "adj_mean": 16.19,
         "ci95_edge": [
           -2.02,
-          4.46
+          4.45
         ],
         "ci95_mean": [
-          12.87,
+          12.86,
           19.34
         ]
       },
@@ -265,7 +265,7 @@
         "key": "new_dems",
         "label": "New Dems",
         "n": 149,
-        "raw_mean": 16.33,
+        "raw_mean": 16.34,
         "raw_median": 14.99,
         "adj_edge": 0.7,
         "adj_mean": 15.58,
@@ -275,7 +275,7 @@
         ],
         "ci95_mean": [
           14.81,
-          16.39
+          16.4
         ]
       },
       {
@@ -299,7 +299,7 @@
         "key": "cpc",
         "label": "CPC /\nprogressives",
         "n": 74,
-        "raw_mean": 15.71,
+        "raw_mean": 15.7,
         "raw_median": 14.12,
         "adj_edge": -0.35,
         "adj_mean": 14.54,
@@ -309,7 +309,7 @@
         ],
         "ci95_mean": [
           12.96,
-          16.03
+          16.02
         ]
       },
       {
@@ -321,11 +321,11 @@
         "adj_edge": -0.68,
         "adj_mean": 14.2,
         "ci95_edge": [
-          -2.48,
+          -2.49,
           1.37
         ],
         "ci95_mean": [
-          12.41,
+          12.4,
           16.25
         ]
       }
@@ -341,10 +341,10 @@
     "adj_mean": 16.68,
     "ci95_edge": [
       -1.91,
-      5.37
+      5.36
     ],
     "ci95_mean": [
-      12.98,
+      12.97,
       20.25
     ]
   },
