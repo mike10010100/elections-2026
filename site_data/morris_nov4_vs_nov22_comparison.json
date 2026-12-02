@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T11:00:01.703690-05:00",
+  "fetched_at": "2026-12-02T12:00:01.412814-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -207,7 +207,7 @@
   },
   "house_replicated_live": {
     "n": 418,
-    "party_mean": 14.88,
+    "party_mean": 14.89,
     "party_median": 14.35,
     "groups": [
       {
@@ -233,10 +233,10 @@
         "n": 29,
         "raw_mean": 17.37,
         "raw_median": 15.76,
-        "adj_edge": 1.18,
+        "adj_edge": 1.17,
         "adj_mean": 16.06,
         "ci95_edge": [
-          -0.56,
+          -0.57,
           3.57
         ],
         "ci95_mean": [
@@ -251,13 +251,13 @@
         "raw_mean": 16.12,
         "raw_median": 15.89,
         "adj_edge": 1.31,
-        "adj_mean": 16.19,
+        "adj_mean": 16.2,
         "ci95_edge": [
-          -2.02,
+          -2.01,
           4.45
         ],
         "ci95_mean": [
-          12.86,
+          12.87,
           19.33
         ]
       },
@@ -270,12 +270,12 @@
         "adj_edge": 0.7,
         "adj_mean": 15.58,
         "ci95_edge": [
-          -0.07,
+          -0.08,
           1.51
         ],
         "ci95_mean": [
           14.81,
-          16.4
+          16.39
         ]
       },
       {
@@ -284,15 +284,15 @@
         "n": 212,
         "raw_mean": 13.68,
         "raw_median": 13.8,
-        "adj_edge": -0.57,
+        "adj_edge": -0.56,
         "adj_mean": 14.32,
         "ci95_edge": [
           -1.39,
-          0.12
+          0.13
         ],
         "ci95_mean": [
-          13.49,
-          15.0
+          13.5,
+          15.01
         ]
       },
       {
@@ -304,8 +304,8 @@
         "adj_edge": -0.35,
         "adj_mean": 14.53,
         "ci95_edge": [
-          -1.92,
-          1.14
+          -1.93,
+          1.13
         ],
         "ci95_mean": [
           12.96,
@@ -337,11 +337,11 @@
     "n": 6,
     "raw_mean": 16.98,
     "raw_median": 16.34,
-    "adj_edge": 1.79,
+    "adj_edge": 1.8,
     "adj_mean": 16.68,
     "ci95_edge": [
       -1.91,
-      5.35
+      5.36
     ],
     "ci95_mean": [
       12.97,
@@ -409,16 +409,16 @@
       "state": "OH",
       "candidate": "Sherrod Brown",
       "early": 2.8,
-      "live": 2.54,
-      "delta": -0.26,
+      "live": 2.55,
+      "delta": -0.25,
       "is_prog": false
     },
     {
       "state": "AK",
       "candidate": "Mary Peltola*",
       "early": -3.66,
-      "live": 0.49,
-      "delta": 4.15,
+      "live": 0.48,
+      "delta": 4.14,
       "is_prog": false
     },
     {
@@ -449,8 +449,8 @@
       "state": "TN",
       "candidate": "Marquita Bradshaw",
       "early": -1.9,
-      "live": -2.02,
-      "delta": -0.12,
+      "live": -2.0,
+      "delta": -0.1,
       "is_prog": true
     },
     {
@@ -499,7 +499,7 @@
       "quadrant": "Movement Progressive (Prog Record + Prog Rhetoric)",
       "n_statewide": 4,
       "nov7_mean": -2.03,
-      "live_mean": -3.08,
+      "live_mean": -3.07,
       "nov7_beat_pct": 0.0,
       "live_beat_pct": 0.0
     }
@@ -515,11 +515,11 @@
     },
     "live": {
       "n": 36,
-      "r2": 0.443,
-      "record_beta": 2.951,
+      "r2": 0.442,
+      "record_beta": 2.952,
       "record_p": 0.005,
       "pivot_beta": -1.327,
-      "pivot_p": 0.5293
+      "pivot_p": 0.5294
     }
   }
 }

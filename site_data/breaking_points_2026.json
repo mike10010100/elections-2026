@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-02T11:00:01.703690-05:00",
+  "fetched_at": "2026-12-02T12:00:01.412814-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
       "description": "PCA across 6 Census ACS features (wnh, blk, hisp, ba, inc, log_dens) for counties shifting >= +14 pts Dem",
       "n_counties": 1568,
       "variance_explained_pct": {
-        "PC1": 35.11,
-        "PC2": 29.93,
-        "PC3": 21.89,
+        "PC1": 35.1,
+        "PC2": 29.92,
+        "PC3": 21.9,
         "PC4": 7.68,
         "PC5": 4.77,
         "PC6": 0.62
@@ -280,8 +280,8 @@
         "county_label": "Licking, OH (New Albany hyperscale hub)",
         "state": "OH",
         "actual_top26_shift_pts": 17.85,
-        "expected_demographic_state_shift_pts": 16.53,
-        "residual_overperformance_pts": 1.32,
+        "expected_demographic_state_shift_pts": 16.54,
+        "residual_overperformance_pts": 1.31,
         "demographics": {
           "hisp_pct": 2.1,
           "blk_pct": 4.2,
@@ -306,8 +306,8 @@
         "county_label": "Madison, OH (West Jefferson DC corridor)",
         "state": "OH",
         "actual_top26_shift_pts": 15.95,
-        "expected_demographic_state_shift_pts": 16.18,
-        "residual_overperformance_pts": -0.23,
+        "expected_demographic_state_shift_pts": 16.19,
+        "residual_overperformance_pts": -0.24,
         "demographics": {
           "hisp_pct": 2.3,
           "blk_pct": 6.5,
@@ -633,14 +633,14 @@
         "top_of_ticket_2024_to_2026": {
           "n": 1051,
           "mean": 12.68,
-          "median": 13.66,
+          "median": 13.67,
           "stdev": 7.32,
           "pct_shifting_dem": 96.2
         },
         "us_senate_2024_to_2026": {
           "n": 697,
           "mean": 12.91,
-          "median": 14.06,
+          "median": 14.07,
           "stdev": 6.86,
           "pct_shifting_dem": 97.3
         },
@@ -847,7 +847,7 @@
       },
       "us_house_vs_state_ag_shift": {
         "n_counties": 1801,
-        "pearson_r": 0.7004
+        "pearson_r": 0.7005
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,
@@ -858,7 +858,7 @@
       "Attorney General": {
         "n": 29,
         "mean": 12.57,
-        "median": 12.17,
+        "median": 12.21,
         "stdev": 5.64,
         "pct_shifting_dem": 96.6
       },
@@ -885,7 +885,7 @@
       },
       "Supreme Court": {
         "n": 10,
-        "mean": 15.73,
+        "mean": 15.74,
         "median": 18.39,
         "stdev": 19.03,
         "pct_shifting_dem": 90.0
@@ -907,7 +907,7 @@
       "ALL_CONTESTED_STATEWIDE_EXEC": {
         "n": 107,
         "mean": 12.27,
-        "median": 12.67,
+        "median": 12.69,
         "stdev": 8.18,
         "pct_shifting_dem": 95.3
       }
