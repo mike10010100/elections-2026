@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T12:00:01.412814-05:00",
+  "fetched_at": "2026-12-02T13:00:01.140453-05:00",
   "house_caucus_comparison_morris_benchmark": {
     "party_average_swing_vs_harris_2024": 14.3,
     "groups": [
@@ -210,8 +210,8 @@
       "senate_margin": -12.15,
       "pres_2024_margin": -29.72,
       "senate_shift_vs_2024": 17.57,
-      "state_house_mean_shift": 19.57,
-      "senate_minus_house_shift": -2.0,
+      "state_house_mean_shift": 19.58,
+      "senate_minus_house_shift": -2.01,
       "eevp": 100
     },
     "NH": {
