@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T16:00:02.068064-05:00",
+  "fetched_at": "2026-12-07T17:00:01.988983-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -319,8 +319,8 @@
         "county_label": "Maricopa, AZ (Phoenix/Mesa hyperscale hub)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.82,
-        "expected_demographic_state_shift_pts": 20.18,
-        "residual_overperformance_pts": -0.36,
+        "expected_demographic_state_shift_pts": 20.19,
+        "residual_overperformance_pts": -0.37,
         "demographics": {
           "hisp_pct": 31.4,
           "blk_pct": 6.4,
@@ -885,9 +885,9 @@
       },
       "Supreme Court": {
         "n": 10,
-        "mean": 15.77,
+        "mean": 15.86,
         "median": 18.39,
-        "stdev": 19.02,
+        "stdev": 18.78,
         "pct_shifting_dem": 90.0
       },
       "Lieutenant Governor": {
@@ -908,7 +908,7 @@
         "n": 107,
         "mean": 12.3,
         "median": 12.77,
-        "stdev": 8.19,
+        "stdev": 8.15,
         "pct_shifting_dem": 95.3
       }
     }
