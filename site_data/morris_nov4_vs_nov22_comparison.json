@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T14:00:01.825043-05:00",
+  "fetched_at": "2026-12-07T15:00:01.319400-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -220,11 +220,11 @@
         "adj_mean": 16.6,
         "ci95_edge": [
           -0.24,
-          4.23
+          4.22
         ],
         "ci95_mean": [
           14.65,
-          19.11
+          19.12
         ]
       },
       {
@@ -233,15 +233,15 @@
         "n": 29,
         "raw_mean": 17.37,
         "raw_median": 15.76,
-        "adj_edge": 1.17,
-        "adj_mean": 16.06,
+        "adj_edge": 1.16,
+        "adj_mean": 16.05,
         "ci95_edge": [
-          -0.57,
+          -0.58,
           3.57
         ],
         "ci95_mean": [
-          14.32,
-          18.45
+          14.31,
+          18.46
         ]
       },
       {
@@ -254,10 +254,10 @@
         "adj_mean": 16.21,
         "ci95_edge": [
           -2.0,
-          4.47
+          4.46
         ],
         "ci95_mean": [
-          12.89,
+          12.9,
           19.35
         ]
       },
@@ -274,7 +274,7 @@
           1.51
         ],
         "ci95_mean": [
-          14.82,
+          14.83,
           16.4
         ]
       },
@@ -282,17 +282,17 @@
         "key": "no_caucus",
         "label": "No caucus",
         "n": 212,
-        "raw_mean": 13.68,
-        "raw_median": 13.8,
+        "raw_mean": 13.69,
+        "raw_median": 13.86,
         "adj_edge": -0.56,
-        "adj_mean": 14.32,
+        "adj_mean": 14.33,
         "ci95_edge": [
           -1.39,
-          0.13
+          0.14
         ],
         "ci95_mean": [
-          13.49,
-          15.01
+          13.5,
+          15.03
         ]
       },
       {
@@ -301,14 +301,14 @@
         "n": 74,
         "raw_mean": 15.7,
         "raw_median": 14.12,
-        "adj_edge": -0.35,
+        "adj_edge": -0.36,
         "adj_mean": 14.54,
         "ci95_edge": [
           -1.93,
           1.13
         ],
         "ci95_mean": [
-          12.96,
+          12.97,
           16.02
         ]
       },
@@ -318,11 +318,11 @@
         "n": 45,
         "raw_mean": 15.65,
         "raw_median": 13.85,
-        "adj_edge": -0.7,
-        "adj_mean": 14.19,
+        "adj_edge": -0.71,
+        "adj_mean": 14.18,
         "ci95_edge": [
-          -2.5,
-          1.35
+          -2.51,
+          1.34
         ],
         "ci95_mean": [
           12.38,
@@ -341,7 +341,7 @@
     "adj_mean": 16.7,
     "ci95_edge": [
       -1.89,
-      5.37
+      5.36
     ],
     "ci95_mean": [
       13.0,
@@ -409,8 +409,8 @@
       "state": "OH",
       "candidate": "Sherrod Brown",
       "early": 2.8,
-      "live": 2.55,
-      "delta": -0.25,
+      "live": 2.59,
+      "delta": -0.21,
       "is_prog": false
     },
     {
@@ -475,7 +475,7 @@
       "quadrant": "Committed Moderate (Mod Record + Mod Rhetoric)",
       "n_statewide": 10,
       "nov7_mean": 2.48,
-      "live_mean": 3.38,
+      "live_mean": 3.39,
       "nov7_beat_pct": 70.0,
       "live_beat_pct": 90.0
     },
@@ -483,7 +483,7 @@
       "quadrant": "Mainstream / Cross-Partisan Populist",
       "n_statewide": 15,
       "nov7_mean": 3.53,
-      "live_mean": 4.06,
+      "live_mean": 4.07,
       "nov7_beat_pct": 86.7,
       "live_beat_pct": 93.3
     },
@@ -515,11 +515,11 @@
     },
     "live": {
       "n": 36,
-      "r2": 0.442,
+      "r2": 0.443,
       "record_beta": 2.952,
       "record_p": 0.005,
-      "pivot_beta": -1.327,
-      "pivot_p": 0.5296
+      "pivot_beta": -1.33,
+      "pivot_p": 0.5284
     }
   }
 }

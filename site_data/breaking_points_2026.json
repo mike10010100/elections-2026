@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T14:00:01.825043-05:00",
+  "fetched_at": "2026-12-07T15:00:01.319400-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -21,7 +21,7 @@
         "PC1": 82.07,
         "PC2": 8.36,
         "PC3": 6.86,
-        "PC4": 2.71
+        "PC4": 2.72
       }
     }
   },
@@ -160,8 +160,8 @@
   "datacenter_corridor_residual_analysis": {
     "description": "OLS regression across all contested U.S. counties controlling for state fixed effects and Census demographics (Hispanic %, Black %, BA+ %, median income, log population density, and 2024 margin). Tests whether prominent data-center controversy counties shifted significantly beyond their demographic baseline.",
     "n_hotspot_counties": 16,
-    "mean_residual_pts": 1.7,
-    "median_residual_pts": 1.53,
+    "mean_residual_pts": 1.73,
+    "median_residual_pts": 1.72,
     "local_referendum_benchmark": {
       "race": "Sabattus, Maine Data Center Moratorium Referendum (#178255)",
       "yes_pct": 66.43,
@@ -189,8 +189,8 @@
         "county_label": "Pecos, TX (West TX data center/water battle)",
         "state": "TX",
         "actual_top26_shift_pts": 35.7,
-        "expected_demographic_state_shift_pts": 28.81,
-        "residual_overperformance_pts": 6.89,
+        "expected_demographic_state_shift_pts": 28.8,
+        "residual_overperformance_pts": 6.9,
         "demographics": {
           "hisp_pct": 69.0,
           "blk_pct": 4.5,
@@ -202,8 +202,8 @@
         "county_label": "Douglas, GA (Atlanta West DC cluster)",
         "state": "GA",
         "actual_top26_shift_pts": 21.7,
-        "expected_demographic_state_shift_pts": 16.64,
-        "residual_overperformance_pts": 5.06,
+        "expected_demographic_state_shift_pts": 16.65,
+        "residual_overperformance_pts": 5.05,
         "demographics": {
           "hisp_pct": 10.2,
           "blk_pct": 49.7,
@@ -215,8 +215,8 @@
         "county_label": "Loudoun, VA (World #1 Data Center Hub)",
         "state": "VA",
         "actual_top26_shift_pts": 21.92,
-        "expected_demographic_state_shift_pts": 16.87,
-        "residual_overperformance_pts": 5.05,
+        "expected_demographic_state_shift_pts": 16.88,
+        "residual_overperformance_pts": 5.04,
         "demographics": {
           "hisp_pct": 13.9,
           "blk_pct": 8.1,
@@ -228,8 +228,8 @@
         "county_label": "Prince William, VA (PW Digital Gateway controversy)",
         "state": "VA",
         "actual_top26_shift_pts": 25.34,
-        "expected_demographic_state_shift_pts": 21.65,
-        "residual_overperformance_pts": 3.69,
+        "expected_demographic_state_shift_pts": 21.67,
+        "residual_overperformance_pts": 3.67,
         "demographics": {
           "hisp_pct": 24.5,
           "blk_pct": 22.2,
@@ -241,8 +241,8 @@
         "county_label": "Spotsylvania, VA (Hyperscale zoning battles)",
         "state": "VA",
         "actual_top26_shift_pts": 20.49,
-        "expected_demographic_state_shift_pts": 17.38,
-        "residual_overperformance_pts": 3.11,
+        "expected_demographic_state_shift_pts": 17.4,
+        "residual_overperformance_pts": 3.09,
         "demographics": {
           "hisp_pct": 10.7,
           "blk_pct": 17.5,
@@ -254,8 +254,8 @@
         "county_label": "Fayette, GA (QTS Fayetteville mega-site)",
         "state": "GA",
         "actual_top26_shift_pts": 16.94,
-        "expected_demographic_state_shift_pts": 15.06,
-        "residual_overperformance_pts": 1.88,
+        "expected_demographic_state_shift_pts": 15.07,
+        "residual_overperformance_pts": 1.87,
         "demographics": {
           "hisp_pct": 7.5,
           "blk_pct": 25.3,
@@ -279,9 +279,9 @@
         "fips": "39089",
         "county_label": "Licking, OH (New Albany hyperscale hub)",
         "state": "OH",
-        "actual_top26_shift_pts": 17.85,
-        "expected_demographic_state_shift_pts": 16.54,
-        "residual_overperformance_pts": 1.31,
+        "actual_top26_shift_pts": 18.23,
+        "expected_demographic_state_shift_pts": 16.55,
+        "residual_overperformance_pts": 1.68,
         "demographics": {
           "hisp_pct": 2.1,
           "blk_pct": 4.2,
@@ -293,8 +293,8 @@
         "county_label": "Pinal, AZ (Casa Grande / Eloy mega-corridor)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.28,
-        "expected_demographic_state_shift_pts": 19.38,
-        "residual_overperformance_pts": -0.1,
+        "expected_demographic_state_shift_pts": 19.39,
+        "residual_overperformance_pts": -0.11,
         "demographics": {
           "hisp_pct": 30.7,
           "blk_pct": 5.4,
@@ -305,8 +305,8 @@
         "fips": "39097",
         "county_label": "Madison, OH (West Jefferson DC corridor)",
         "state": "OH",
-        "actual_top26_shift_pts": 15.95,
-        "expected_demographic_state_shift_pts": 16.19,
+        "actual_top26_shift_pts": 15.96,
+        "expected_demographic_state_shift_pts": 16.2,
         "residual_overperformance_pts": -0.24,
         "demographics": {
           "hisp_pct": 2.3,
@@ -319,8 +319,8 @@
         "county_label": "Maricopa, AZ (Phoenix/Mesa hyperscale hub)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.82,
-        "expected_demographic_state_shift_pts": 20.17,
-        "residual_overperformance_pts": -0.35,
+        "expected_demographic_state_shift_pts": 20.18,
+        "residual_overperformance_pts": -0.36,
         "demographics": {
           "hisp_pct": 31.4,
           "blk_pct": 6.4,
@@ -332,8 +332,8 @@
         "county_label": "Culpeper, VA (Culpeper Tech Zone)",
         "state": "VA",
         "actual_top26_shift_pts": 16.85,
-        "expected_demographic_state_shift_pts": 17.22,
-        "residual_overperformance_pts": -0.37,
+        "expected_demographic_state_shift_pts": 17.23,
+        "residual_overperformance_pts": -0.38,
         "demographics": {
           "hisp_pct": 11.6,
           "blk_pct": 14.6,
@@ -358,8 +358,8 @@
         "county_label": "Fauquier, VA (Exurban DC battles)",
         "state": "VA",
         "actual_top26_shift_pts": 13.47,
-        "expected_demographic_state_shift_pts": 15.8,
-        "residual_overperformance_pts": -2.33,
+        "expected_demographic_state_shift_pts": 15.81,
+        "residual_overperformance_pts": -2.34,
         "demographics": {
           "hisp_pct": 9.2,
           "blk_pct": 7.8,
@@ -370,9 +370,9 @@
         "fips": "39041",
         "county_label": "Delaware, OH (Columbus exurban DC corridor)",
         "state": "OH",
-        "actual_top26_shift_pts": 11.07,
-        "expected_demographic_state_shift_pts": 14.28,
-        "residual_overperformance_pts": -3.21,
+        "actual_top26_shift_pts": 11.18,
+        "expected_demographic_state_shift_pts": 14.29,
+        "residual_overperformance_pts": -3.11,
         "demographics": {
           "hisp_pct": 2.8,
           "blk_pct": 3.9,
@@ -405,7 +405,7 @@
         "top_of_ticket_2024_to_2026": {
           "n": 3112,
           "mean": 13.3,
-          "median": 14.08,
+          "median": 14.09,
           "stdev": 8.87,
           "pct_shifting_dem": 94.8
         },
@@ -427,12 +427,12 @@
           "n": 2150,
           "mean": 12.18,
           "median": 11.5,
-          "stdev": 10.56,
+          "stdev": 10.57,
           "pct_shifting_dem": 90.9
         },
         "attorney_general_2024_to_2026": {
           "n": 1813,
-          "mean": 10.31,
+          "mean": 10.32,
           "median": 9.4,
           "stdev": 7.19,
           "pct_shifting_dem": 96.9
@@ -639,7 +639,7 @@
         },
         "us_senate_2024_to_2026": {
           "n": 697,
-          "mean": 12.91,
+          "mean": 12.9,
           "median": 14.07,
           "stdev": 6.86,
           "pct_shifting_dem": 97.3
@@ -653,14 +653,14 @@
         },
         "governor_2024_to_2026": {
           "n": 648,
-          "mean": 12.63,
+          "mean": 12.62,
           "median": 11.36,
           "stdev": 10.66,
           "pct_shifting_dem": 89.8
         },
         "attorney_general_2024_to_2026": {
           "n": 492,
-          "mean": 7.56,
+          "mean": 7.55,
           "median": 7.24,
           "stdev": 5.18,
           "pct_shifting_dem": 94.9
@@ -697,7 +697,7 @@
         "us_senate_2024_to_2026": {
           "n": 130,
           "mean": 13.05,
-          "median": 13.59,
+          "median": 13.63,
           "stdev": 9.22,
           "pct_shifting_dem": 96.2
         },
@@ -712,7 +712,7 @@
           "n": 124,
           "mean": 8.01,
           "median": 8.28,
-          "stdev": 12.97,
+          "stdev": 12.98,
           "pct_shifting_dem": 85.5
         },
         "attorney_general_2024_to_2026": {
@@ -746,7 +746,7 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 325,
-          "mean": 15.75,
+          "mean": 15.76,
           "median": 15.68,
           "stdev": 5.16,
           "pct_shifting_dem": 99.7
@@ -754,13 +754,13 @@
         "us_senate_2024_to_2026": {
           "n": 316,
           "mean": 15.93,
-          "median": 15.68,
+          "median": 15.71,
           "stdev": 4.97,
           "pct_shifting_dem": 100.0
         },
         "us_house_2024_to_2026": {
           "n": 325,
-          "mean": 12.38,
+          "mean": 12.39,
           "median": 11.83,
           "stdev": 5.15,
           "pct_shifting_dem": 99.4
@@ -810,7 +810,7 @@
         },
         "us_senate_2024_to_2026": {
           "n": 1180,
-          "mean": 14.41,
+          "mean": 14.4,
           "median": 14.98,
           "stdev": 6.67,
           "pct_shifting_dem": 97.2
@@ -851,43 +851,43 @@
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,
-        "pearson_r": 0.6486
+        "pearson_r": 0.6487
       }
     },
     "statewide_downballot_executive_races": {
       "Attorney General": {
         "n": 29,
         "mean": 12.59,
-        "median": 12.21,
+        "median": 12.37,
         "stdev": 5.65,
         "pct_shifting_dem": 96.6
       },
       "Secretary of State": {
         "n": 25,
-        "mean": 12.39,
+        "mean": 12.4,
         "median": 12.66,
         "stdev": 7.09,
         "pct_shifting_dem": 96.0
       },
       "Treasurer": {
         "n": 21,
-        "mean": 10.54,
+        "mean": 10.55,
         "median": 11.34,
         "stdev": 5.26,
         "pct_shifting_dem": 95.2
       },
       "Auditor": {
         "n": 10,
-        "mean": 12.07,
+        "mean": 12.09,
         "median": 12.39,
-        "stdev": 6.05,
+        "stdev": 6.04,
         "pct_shifting_dem": 100.0
       },
       "Supreme Court": {
         "n": 10,
-        "mean": 15.74,
+        "mean": 15.77,
         "median": 18.39,
-        "stdev": 19.03,
+        "stdev": 19.02,
         "pct_shifting_dem": 90.0
       },
       "Lieutenant Governor": {
@@ -906,8 +906,8 @@
       },
       "ALL_CONTESTED_STATEWIDE_EXEC": {
         "n": 107,
-        "mean": 12.29,
-        "median": 12.69,
+        "mean": 12.3,
+        "median": 12.77,
         "stdev": 8.19,
         "pct_shifting_dem": 95.3
       }

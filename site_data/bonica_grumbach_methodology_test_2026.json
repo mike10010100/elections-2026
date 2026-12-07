@@ -254,21 +254,21 @@
       "mean_record_score": 0.66,
       "mean_rhetoric_score": 0.44,
       "mean_moderation_pivot": -0.22,
-      "mean_shift_vs_2024": 18.66,
-      "mean_overperf_all": 4.22,
+      "mean_shift_vs_2024": 18.69,
+      "mean_overperf_all": 4.24,
       "median_overperf_all": 3.77,
       "ci95_overperf_all": [
-        1.52,
-        6.93
+        1.54,
+        6.95
       ],
-      "mean_overperf_statewide_vs_house": 3.38,
+      "mean_overperf_statewide_vs_house": 3.39,
       "median_overperf_statewide_vs_house": 2.21,
       "pct_beating_benchmark_statewide": 90.0,
       "notable_examples": [
         "Scott Colom (MS Senate: +6.51 pts)",
         "Adam Hamilton (KS Senate: +7.65 pts)",
         "Mary Peltola (AK Senate: +0.48 pts)",
-        "Mark Warner (VA Senate: +4.05 pts)",
+        "Mark Warner (VA Senate: +4.14 pts)",
         "John Hickenlooper (CO Senate: +1.77 pts)",
         "Amy Klobuchar (MN Governor: +1.16 pts)"
       ]
@@ -280,19 +280,19 @@
       "mean_record_score": 0.13,
       "mean_rhetoric_score": 0.24,
       "mean_moderation_pivot": 0.11,
-      "mean_shift_vs_2024": 18.29,
-      "mean_overperf_all": 4.06,
+      "mean_shift_vs_2024": 18.31,
+      "mean_overperf_all": 4.07,
       "median_overperf_all": 3.28,
       "ci95_overperf_all": [
-        2.36,
-        5.76
+        2.37,
+        5.77
       ],
-      "mean_overperf_statewide_vs_house": 4.06,
+      "mean_overperf_statewide_vs_house": 4.07,
       "median_overperf_statewide_vs_house": 3.28,
       "pct_beating_benchmark_statewide": 93.3,
       "notable_examples": [
         "James Talarico (TX Senate: +6.13 pts)",
-        "Sherrod Brown (OH Senate: +2.55 pts)",
+        "Sherrod Brown (OH Senate: +2.59 pts)",
         "Roy Cooper (NC Senate: +5.59 pts)",
         "Jon Ossoff (GA Senate: +7.36 pts)",
         "Josh Turek (IA Senate: +3.19 pts)",
@@ -356,50 +356,50 @@
     "all49_record_bivariate": {
       "n": 49,
       "k": 2,
-      "r2": 0.193,
+      "r2": 0.194,
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 2.792,
+          "beta": 2.804,
           "se_hc1": 0.815,
-          "ci95_low": 1.153,
-          "ci95_high": 4.432,
-          "t_stat": 3.43,
-          "p_value": 0.0013
+          "ci95_low": 1.164,
+          "ci95_high": 4.443,
+          "t_stat": 3.44,
+          "p_value": 0.0012
         },
         {
           "term": "Past Record (+ = Moderate)",
-          "beta": 3.145,
+          "beta": 3.152,
           "se_hc1": 1.039,
-          "ci95_low": 1.054,
-          "ci95_high": 5.235,
+          "ci95_low": 1.061,
+          "ci95_high": 5.243,
           "t_stat": 3.03,
-          "p_value": 0.004
+          "p_value": 0.0039
         }
       ]
     },
     "all49_rhetoric_bivariate": {
       "n": 49,
       "k": 2,
-      "r2": 0.158,
+      "r2": 0.159,
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 2.244,
+          "beta": 2.254,
           "se_hc1": 0.826,
-          "ci95_low": 0.583,
-          "ci95_high": 3.905,
-          "t_stat": 2.72,
-          "p_value": 0.0092
+          "ci95_low": 0.592,
+          "ci95_high": 3.915,
+          "t_stat": 2.73,
+          "p_value": 0.0089
         },
         {
           "term": "2026 Rhetoric (+ = Moderate)",
-          "beta": 4.289,
+          "beta": 4.298,
           "se_hc1": 1.294,
-          "ci95_low": 1.685,
-          "ci95_high": 6.893,
-          "t_stat": 3.31,
-          "p_value": 0.0018
+          "ci95_low": 1.694,
+          "ci95_high": 6.902,
+          "t_stat": 3.32,
+          "p_value": 0.0017
         }
       ]
     },
@@ -410,20 +410,20 @@
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 2.436,
+          "beta": 2.447,
           "se_hc1": 0.815,
-          "ci95_low": 0.797,
-          "ci95_high": 4.075,
-          "t_stat": 2.99,
-          "p_value": 0.0044
+          "ci95_low": 0.807,
+          "ci95_high": 4.086,
+          "t_stat": 3.0,
+          "p_value": 0.0043
         },
         {
           "term": "1D Composite PCA (+1 SD Mod)",
-          "beta": 2.675,
+          "beta": 2.681,
           "se_hc1": 0.831,
-          "ci95_low": 1.003,
-          "ci95_high": 4.348,
-          "t_stat": 3.22,
+          "ci95_low": 1.009,
+          "ci95_high": 4.354,
+          "t_stat": 3.23,
           "p_value": 0.0023
         }
       ]
@@ -437,63 +437,63 @@
           "term": "Intercept",
           "beta": 2.204,
           "se_hc1": 1.001,
-          "ci95_low": 0.185,
-          "ci95_high": 4.223,
+          "ci95_low": 0.183,
+          "ci95_high": 4.225,
           "t_stat": 2.2,
-          "p_value": 0.0332
+          "p_value": 0.0333
         },
         {
           "term": "Past Record (+ = Moderate)",
-          "beta": 3.119,
-          "se_hc1": 1.131,
-          "ci95_low": 0.835,
-          "ci95_high": 5.402,
-          "t_stat": 2.76,
-          "p_value": 0.0086
+          "beta": 3.133,
+          "se_hc1": 1.132,
+          "ci95_low": 0.847,
+          "ci95_high": 5.418,
+          "t_stat": 2.77,
+          "p_value": 0.0084
         },
         {
           "term": "Rhetorical Moderation Pivot",
-          "beta": -0.134,
-          "se_hc1": 2.237,
-          "ci95_low": -4.648,
-          "ci95_high": 4.379,
-          "t_stat": -0.06,
-          "p_value": 0.9524
+          "beta": -0.118,
+          "se_hc1": 2.238,
+          "ci95_low": -4.635,
+          "ci95_high": 4.399,
+          "t_stat": -0.05,
+          "p_value": 0.9581
         },
         {
           "term": "Democratic Incumbent",
-          "beta": -0.538,
-          "se_hc1": 1.29,
-          "ci95_low": -3.142,
-          "ci95_high": 2.066,
-          "t_stat": -0.42,
-          "p_value": 0.6787
+          "beta": -0.502,
+          "se_hc1": 1.297,
+          "ci95_low": -3.119,
+          "ci95_high": 2.115,
+          "t_stat": -0.39,
+          "p_value": 0.7006
         },
         {
           "term": "Republican Incumbent",
           "beta": 1.84,
           "se_hc1": 2.383,
-          "ci95_low": -2.969,
-          "ci95_high": 6.648,
+          "ci95_low": -2.968,
+          "ci95_high": 6.649,
           "t_stat": 0.77,
-          "p_value": 0.4444
+          "p_value": 0.4442
         },
         {
           "term": "Log(Dem/GOP Total Spend)",
-          "beta": 0.24,
-          "se_hc1": 0.424,
-          "ci95_low": -0.615,
-          "ci95_high": 1.096,
-          "t_stat": 0.57,
-          "p_value": 0.574
+          "beta": 0.235,
+          "se_hc1": 0.425,
+          "ci95_low": -0.623,
+          "ci95_high": 1.094,
+          "t_stat": 0.55,
+          "p_value": 0.5831
         },
         {
           "term": "GOP Scandal (Ken Paxton)",
-          "beta": 4.012,
+          "beta": 4.006,
           "se_hc1": 0.989,
-          "ci95_low": 2.017,
-          "ci95_high": 6.007,
-          "t_stat": 4.06,
+          "ci95_low": 2.01,
+          "ci95_high": 6.003,
+          "t_stat": 4.05,
           "p_value": 0.0002
         }
       ]
@@ -501,24 +501,24 @@
     "statewide36_record_bivariate": {
       "n": 36,
       "k": 2,
-      "r2": 0.396,
+      "r2": 0.397,
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 2.336,
+          "beta": 2.342,
           "se_hc1": 0.654,
-          "ci95_low": 1.007,
-          "ci95_high": 3.665,
-          "t_stat": 3.57,
+          "ci95_low": 1.012,
+          "ci95_high": 3.671,
+          "t_stat": 3.58,
           "p_value": 0.0011
         },
         {
           "term": "Past Record (+ = Moderate)",
-          "beta": 3.596,
-          "se_hc1": 0.753,
-          "ci95_low": 2.065,
-          "ci95_high": 5.127,
-          "t_stat": 4.77,
+          "beta": 3.6,
+          "se_hc1": 0.754,
+          "ci95_low": 2.069,
+          "ci95_high": 5.132,
+          "t_stat": 4.78,
           "p_value": 0.0
         }
       ]
@@ -530,19 +530,19 @@
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 1.566,
+          "beta": 1.571,
           "se_hc1": 0.683,
-          "ci95_low": 0.178,
-          "ci95_high": 2.953,
-          "t_stat": 2.29,
-          "p_value": 0.0282
+          "ci95_low": 0.182,
+          "ci95_high": 2.959,
+          "t_stat": 2.3,
+          "p_value": 0.0278
         },
         {
           "term": "2026 Rhetoric (+ = Moderate)",
-          "beta": 4.565,
+          "beta": 4.569,
           "se_hc1": 1.069,
-          "ci95_low": 2.393,
-          "ci95_high": 6.737,
+          "ci95_low": 2.396,
+          "ci95_high": 6.742,
           "t_stat": 4.27,
           "p_value": 0.0001
         }
@@ -555,19 +555,19 @@
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 1.642,
+          "beta": 1.647,
           "se_hc1": 0.643,
-          "ci95_low": 0.335,
-          "ci95_high": 2.948,
-          "t_stat": 2.55,
-          "p_value": 0.0153
+          "ci95_low": 0.34,
+          "ci95_high": 2.953,
+          "t_stat": 2.56,
+          "p_value": 0.015
         },
         {
           "term": "1D Composite PCA (+1 SD Mod)",
-          "beta": 2.792,
-          "se_hc1": 0.598,
-          "ci95_low": 1.576,
-          "ci95_high": 4.008,
+          "beta": 2.795,
+          "se_hc1": 0.599,
+          "ci95_low": 1.578,
+          "ci95_high": 4.012,
           "t_stat": 4.67,
           "p_value": 0.0
         }
@@ -576,69 +576,69 @@
     "statewide36_full_covariate_model": {
       "n": 36,
       "k": 7,
-      "r2": 0.442,
+      "r2": 0.443,
       "coefficients": [
         {
           "term": "Intercept",
-          "beta": 2.316,
-          "se_hc1": 1.064,
-          "ci95_low": 0.139,
-          "ci95_high": 4.492,
+          "beta": 2.32,
+          "se_hc1": 1.065,
+          "ci95_low": 0.142,
+          "ci95_high": 4.498,
           "t_stat": 2.18,
-          "p_value": 0.0378
+          "p_value": 0.0376
         },
         {
           "term": "Past Record (+ = Moderate)",
           "beta": 2.952,
-          "se_hc1": 0.971,
+          "se_hc1": 0.972,
           "ci95_low": 0.965,
-          "ci95_high": 4.938,
+          "ci95_high": 4.939,
           "t_stat": 3.04,
           "p_value": 0.005
         },
         {
           "term": "Rhetorical Moderation Pivot",
-          "beta": -1.327,
+          "beta": -1.33,
           "se_hc1": 2.085,
-          "ci95_low": -5.59,
-          "ci95_high": 2.937,
+          "ci95_low": -5.594,
+          "ci95_high": 2.933,
           "t_stat": -0.64,
-          "p_value": 0.5296
+          "p_value": 0.5284
         },
         {
           "term": "Democratic Incumbent",
-          "beta": -1.377,
-          "se_hc1": 1.667,
+          "beta": -1.375,
+          "se_hc1": 1.668,
           "ci95_low": -4.787,
-          "ci95_high": 2.033,
-          "t_stat": -0.83,
-          "p_value": 0.4156
+          "ci95_high": 2.037,
+          "t_stat": -0.82,
+          "p_value": 0.4167
         },
         {
           "term": "Republican Incumbent",
-          "beta": 1.117,
+          "beta": 1.119,
           "se_hc1": 1.681,
-          "ci95_low": -2.322,
-          "ci95_high": 4.555,
-          "t_stat": 0.66,
-          "p_value": 0.5118
+          "ci95_low": -2.32,
+          "ci95_high": 4.557,
+          "t_stat": 0.67,
+          "p_value": 0.5111
         },
         {
           "term": "Log(Dem/GOP Total Spend)",
-          "beta": 0.305,
-          "se_hc1": 0.454,
-          "ci95_low": -0.624,
-          "ci95_high": 1.234,
-          "t_stat": 0.67,
-          "p_value": 0.5068
+          "beta": 0.309,
+          "se_hc1": 0.455,
+          "ci95_low": -0.622,
+          "ci95_high": 1.239,
+          "t_stat": 0.68,
+          "p_value": 0.5029
         },
         {
           "term": "GOP Scandal (Ken Paxton)",
-          "beta": 4.27,
+          "beta": 4.268,
           "se_hc1": 1.064,
-          "ci95_low": 2.095,
-          "ci95_high": 6.445,
-          "t_stat": 4.02,
+          "ci95_low": 2.091,
+          "ci95_high": 6.444,
+          "t_stat": 4.01,
           "p_value": 0.0004
         }
       ]
@@ -760,18 +760,18 @@
       "moderate_senate_states": {
         "Blue Base (Harris >= 55%)": {
           "counties": 140,
-          "total_turnout_26_vs_24_pct": 84.1,
-          "dem_votes_26_vs_24_pct": 95.5
+          "total_turnout_26_vs_24_pct": 84.2,
+          "dem_votes_26_vs_24_pct": 95.7
         },
         "Swing (Harris 45–55%)": {
           "counties": 128,
-          "total_turnout_26_vs_24_pct": 84.7,
-          "dem_votes_26_vs_24_pct": 102.6
+          "total_turnout_26_vs_24_pct": 84.8,
+          "dem_votes_26_vs_24_pct": 102.7
         },
         "Red (Harris < 45%)": {
           "counties": 1045,
           "total_turnout_26_vs_24_pct": 77.8,
-          "dem_votes_26_vs_24_pct": 100.8
+          "dem_votes_26_vs_24_pct": 100.9
         }
       }
     }
