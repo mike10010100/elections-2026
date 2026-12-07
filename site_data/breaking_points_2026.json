@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T12:00:01.911476-05:00",
+  "fetched_at": "2026-12-07T10:00:01.901324-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -161,7 +161,7 @@
     "description": "OLS regression across all contested U.S. counties controlling for state fixed effects and Census demographics (Hispanic %, Black %, BA+ %, median income, log population density, and 2024 margin). Tests whether prominent data-center controversy counties shifted significantly beyond their demographic baseline.",
     "n_hotspot_counties": 16,
     "mean_residual_pts": 1.7,
-    "median_residual_pts": 1.54,
+    "median_residual_pts": 1.53,
     "local_referendum_benchmark": {
       "race": "Sabattus, Maine Data Center Moratorium Referendum (#178255)",
       "yes_pct": 66.43,
@@ -293,8 +293,8 @@
         "county_label": "Pinal, AZ (Casa Grande / Eloy mega-corridor)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.28,
-        "expected_demographic_state_shift_pts": 19.39,
-        "residual_overperformance_pts": -0.11,
+        "expected_demographic_state_shift_pts": 19.38,
+        "residual_overperformance_pts": -0.1,
         "demographics": {
           "hisp_pct": 30.7,
           "blk_pct": 5.4,
@@ -418,7 +418,7 @@
         },
         "us_house_2024_to_2026": {
           "n": 3099,
-          "mean": 11.86,
+          "mean": 11.87,
           "median": 11.38,
           "stdev": 7.65,
           "pct_shifting_dem": 96.3
@@ -427,7 +427,7 @@
           "n": 2150,
           "mean": 12.18,
           "median": 11.5,
-          "stdev": 10.57,
+          "stdev": 10.56,
           "pct_shifting_dem": 90.9
         },
         "attorney_general_2024_to_2026": {
@@ -548,7 +548,7 @@
           "n": 123,
           "mean": 14.14,
           "median": 13.68,
-          "stdev": 5.87,
+          "stdev": 5.88,
           "pct_shifting_dem": 100.0
         }
       }
@@ -872,7 +872,7 @@
       "Treasurer": {
         "n": 21,
         "mean": 10.54,
-        "median": 11.32,
+        "median": 11.34,
         "stdev": 5.26,
         "pct_shifting_dem": 95.2
       },
