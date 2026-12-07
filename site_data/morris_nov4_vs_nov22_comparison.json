@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:00:01.988983-05:00",
+  "fetched_at": "2026-12-07T18:00:01.494850-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -208,7 +208,7 @@
   "house_replicated_live": {
     "n": 418,
     "party_mean": 14.9,
-    "party_median": 14.43,
+    "party_median": 14.38,
     "groups": [
       {
         "key": "blue_dogs",
@@ -219,11 +219,11 @@
         "adj_edge": 1.7,
         "adj_mean": 16.6,
         "ci95_edge": [
-          -0.25,
+          -0.26,
           4.22
         ],
         "ci95_mean": [
-          14.65,
+          14.64,
           19.12
         ]
       },
@@ -233,32 +233,32 @@
         "n": 29,
         "raw_mean": 17.37,
         "raw_median": 15.76,
-        "adj_edge": 1.16,
-        "adj_mean": 16.05,
+        "adj_edge": 1.15,
+        "adj_mean": 16.06,
         "ci95_edge": [
-          -0.58,
-          3.56
+          -0.59,
+          3.55
         ],
         "ci95_mean": [
-          14.31,
-          18.45
+          14.32,
+          18.46
         ]
       },
       {
         "key": "dsa_carveout",
         "label": "DSA carveout\n(+Casar)",
         "n": 7,
-        "raw_mean": 16.13,
-        "raw_median": 15.83,
-        "adj_edge": 1.33,
-        "adj_mean": 16.23,
+        "raw_mean": 16.3,
+        "raw_median": 15.99,
+        "adj_edge": 1.38,
+        "adj_mean": 16.28,
         "ci95_edge": [
-          -2.02,
-          4.51
+          -1.96,
+          4.77
         ],
         "ci95_mean": [
-          12.87,
-          19.4
+          12.94,
+          19.67
         ]
       },
       {
@@ -268,14 +268,14 @@
         "raw_mean": 16.35,
         "raw_median": 14.99,
         "adj_edge": 0.7,
-        "adj_mean": 15.59,
+        "adj_mean": 15.6,
         "ci95_edge": [
           -0.06,
           1.51
         ],
         "ci95_mean": [
-          14.84,
-          16.41
+          14.85,
+          16.42
         ]
       },
       {
@@ -285,48 +285,48 @@
         "raw_mean": 13.69,
         "raw_median": 13.86,
         "adj_edge": -0.56,
-        "adj_mean": 14.34,
+        "adj_mean": 14.35,
         "ci95_edge": [
-          -1.38,
-          0.15
+          -1.39,
+          0.13
         ],
         "ci95_mean": [
           13.51,
-          15.04
+          15.03
         ]
       },
       {
         "key": "cpc",
         "label": "CPC /\nprogressives",
         "n": 74,
-        "raw_mean": 15.71,
+        "raw_mean": 15.72,
         "raw_median": 14.23,
-        "adj_edge": -0.35,
+        "adj_edge": -0.36,
         "adj_mean": 14.54,
         "ci95_edge": [
-          -1.93,
-          1.13
+          -1.94,
+          1.14
         ],
         "ci95_mean": [
-          12.97,
-          16.03
+          12.96,
+          16.05
         ]
       },
       {
         "key": "cpc_only",
         "label": "CPC-only\n(ex-New Dem)",
         "n": 45,
-        "raw_mean": 15.66,
+        "raw_mean": 15.68,
         "raw_median": 13.85,
-        "adj_edge": -0.71,
-        "adj_mean": 14.18,
+        "adj_edge": -0.72,
+        "adj_mean": 14.19,
         "ci95_edge": [
-          -2.52,
-          1.32
+          -2.53,
+          1.33
         ],
         "ci95_mean": [
-          12.38,
-          16.22
+          12.37,
+          16.24
         ]
       }
     ]
@@ -335,17 +335,17 @@
     "key": "dsa_2026_6",
     "label": "DSA 2026 Endorsed (n=6)",
     "n": 6,
-    "raw_mean": 17.0,
-    "raw_median": 16.31,
-    "adj_edge": 1.82,
-    "adj_mean": 16.72,
+    "raw_mean": 17.2,
+    "raw_median": 16.4,
+    "adj_edge": 1.89,
+    "adj_mean": 16.79,
     "ci95_edge": [
-      -1.91,
-      5.38
+      -1.88,
+      5.82
     ],
     "ci95_mean": [
-      12.98,
-      20.28
+      13.03,
+      20.72
     ]
   },
   "senate_nov4_vs_live": [

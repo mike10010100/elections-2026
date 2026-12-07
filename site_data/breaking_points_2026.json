@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T17:00:01.988983-05:00",
+  "fetched_at": "2026-12-07T18:00:01.494850-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -202,8 +202,8 @@
         "county_label": "Douglas, GA (Atlanta West DC cluster)",
         "state": "GA",
         "actual_top26_shift_pts": 21.7,
-        "expected_demographic_state_shift_pts": 16.65,
-        "residual_overperformance_pts": 5.05,
+        "expected_demographic_state_shift_pts": 16.66,
+        "residual_overperformance_pts": 5.04,
         "demographics": {
           "hisp_pct": 10.2,
           "blk_pct": 49.7,
@@ -215,8 +215,8 @@
         "county_label": "Loudoun, VA (World #1 Data Center Hub)",
         "state": "VA",
         "actual_top26_shift_pts": 21.92,
-        "expected_demographic_state_shift_pts": 16.91,
-        "residual_overperformance_pts": 5.01,
+        "expected_demographic_state_shift_pts": 16.9,
+        "residual_overperformance_pts": 5.02,
         "demographics": {
           "hisp_pct": 13.9,
           "blk_pct": 8.1,
@@ -358,8 +358,8 @@
         "county_label": "Fauquier, VA (Exurban DC battles)",
         "state": "VA",
         "actual_top26_shift_pts": 13.47,
-        "expected_demographic_state_shift_pts": 15.84,
-        "residual_overperformance_pts": -2.37,
+        "expected_demographic_state_shift_pts": 15.83,
+        "residual_overperformance_pts": -2.36,
         "demographics": {
           "hisp_pct": 9.2,
           "blk_pct": 7.8,
@@ -689,7 +689,7 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 181,
-          "mean": 11.25,
+          "mean": 11.24,
           "median": 12.48,
           "stdev": 10.77,
           "pct_shifting_dem": 93.4
@@ -719,7 +719,7 @@
           "n": 108,
           "mean": 7.9,
           "median": 6.87,
-          "stdev": 5.67,
+          "stdev": 5.68,
           "pct_shifting_dem": 95.4
         }
       }
@@ -767,7 +767,7 @@
         },
         "governor_2024_to_2026": {
           "n": 168,
-          "mean": 11.15,
+          "mean": 11.16,
           "median": 11.12,
           "stdev": 6.4,
           "pct_shifting_dem": 98.2
@@ -857,9 +857,9 @@
     "statewide_downballot_executive_races": {
       "Attorney General": {
         "n": 29,
-        "mean": 12.59,
+        "mean": 12.62,
         "median": 12.37,
-        "stdev": 5.65,
+        "stdev": 5.63,
         "pct_shifting_dem": 96.6
       },
       "Secretary of State": {
@@ -885,9 +885,9 @@
       },
       "Supreme Court": {
         "n": 10,
-        "mean": 15.86,
+        "mean": 15.9,
         "median": 18.39,
-        "stdev": 18.78,
+        "stdev": 18.85,
         "pct_shifting_dem": 90.0
       },
       "Lieutenant Governor": {
@@ -906,9 +906,9 @@
       },
       "ALL_CONTESTED_STATEWIDE_EXEC": {
         "n": 107,
-        "mean": 12.3,
+        "mean": 12.31,
         "median": 12.77,
-        "stdev": 8.15,
+        "stdev": 8.16,
         "pct_shifting_dem": 95.3
       }
     }
