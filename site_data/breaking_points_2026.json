@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T16:00:01.868196-05:00",
+  "fetched_at": "2026-12-08T18:00:01.772663-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -639,7 +639,7 @@
         },
         "us_senate_2024_to_2026": {
           "n": 697,
-          "mean": 12.9,
+          "mean": 12.91,
           "median": 14.07,
           "stdev": 6.86,
           "pct_shifting_dem": 97.3
@@ -810,7 +810,7 @@
         },
         "us_senate_2024_to_2026": {
           "n": 1180,
-          "mean": 14.4,
+          "mean": 14.41,
           "median": 15.0,
           "stdev": 6.68,
           "pct_shifting_dem": 97.2
