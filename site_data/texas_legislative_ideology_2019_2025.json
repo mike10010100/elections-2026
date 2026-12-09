@@ -120,11 +120,11 @@
       "career_mean_liberalism_percentile": 62.9,
       "election_2026": {
         "office": "U.S. Senate",
-        "margin_pct": 12.1,
-        "dem_votes": 5447080,
-        "gop_votes": 4250704,
-        "dem_pct": 55.09,
-        "gop_pct": 42.99,
+        "margin_pct": 12.14,
+        "dem_votes": 5469631,
+        "gop_votes": 4264317,
+        "dem_pct": 55.08,
+        "gop_pct": 42.94,
         "gop_opponent": "Ken Paxton"
       }
     },
@@ -183,11 +183,11 @@
       "career_mean_liberalism_percentile": 94.0,
       "election_2026": {
         "office": "Governor",
-        "margin_pct": 7.13,
-        "dem_votes": 5232690,
-        "gop_votes": 4525990,
-        "dem_pct": 52.82,
-        "gop_pct": 45.69,
+        "margin_pct": 7.16,
+        "dem_votes": 5253023,
+        "gop_votes": 4540462,
+        "dem_pct": 52.81,
+        "gop_pct": 45.65,
         "gop_opponent": "Greg Abbott"
       }
     },
@@ -263,11 +263,11 @@
       "career_mean_liberalism_percentile": 91.8,
       "election_2026": {
         "office": "Lieutenant Governor",
-        "margin_pct": 6.1,
-        "dem_votes": 5085428,
-        "gop_votes": 4486096,
-        "dem_pct": 51.73,
-        "gop_pct": 45.64,
+        "margin_pct": 6.13,
+        "dem_votes": 5105148,
+        "gop_votes": 4500447,
+        "dem_pct": 51.74,
+        "gop_pct": 45.61,
         "gop_opponent": "Dan Patrick"
       }
     },
@@ -321,11 +321,11 @@
       "career_mean_liberalism_percentile": 80.0,
       "election_2026": {
         "office": "Railroad Commissioner (Term Exp 2032)",
-        "margin_pct": 6.97,
-        "dem_votes": 5105065,
-        "gop_votes": 4427530,
-        "dem_pct": 52.52,
-        "gop_pct": 45.55,
+        "margin_pct": 7.01,
+        "dem_votes": 5123516,
+        "gop_votes": 4439986,
+        "dem_pct": 52.54,
+        "gop_pct": 45.53,
         "gop_opponent": "Bo French"
       }
     },
@@ -346,11 +346,11 @@
       "career_mean_liberalism_percentile": 66.7,
       "election_2026": {
         "office": "Attorney General",
-        "margin_pct": 6.44,
-        "dem_votes": 5135525,
-        "gop_votes": 4503855,
-        "dem_pct": 52.38,
-        "gop_pct": 45.93,
+        "margin_pct": 6.48,
+        "dem_votes": 5154152,
+        "gop_votes": 4516516,
+        "dem_pct": 52.4,
+        "gop_pct": 45.91,
         "gop_opponent": "Mayes Middleton"
       }
     },
@@ -371,11 +371,11 @@
       "career_mean_liberalism_percentile": 100.0,
       "election_2026": {
         "office": "Comptroller",
-        "margin_pct": 5.15,
-        "dem_votes": 5016329,
-        "gop_votes": 4512804,
-        "dem_pct": 51.3,
-        "gop_pct": 46.15,
+        "margin_pct": 5.18,
+        "dem_votes": 5034423,
+        "gop_votes": 4525984,
+        "dem_pct": 51.32,
+        "gop_pct": 46.14,
         "gop_opponent": "Don Huffines"
       }
     }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T16:00:01.682688-05:00",
+  "fetched_at": "2026-12-09T17:00:01.294053-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -207,7 +207,7 @@
   },
   "house_replicated_live": {
     "n": 418,
-    "party_mean": 14.9,
+    "party_mean": 14.91,
     "party_median": 14.38,
     "groups": [
       {
@@ -217,13 +217,13 @@
         "raw_mean": 19.12,
         "raw_median": 15.87,
         "adj_edge": 1.7,
-        "adj_mean": 16.6,
+        "adj_mean": 16.61,
         "ci95_edge": [
           -0.26,
-          4.22
+          4.21
         ],
         "ci95_mean": [
-          14.64,
+          14.65,
           19.12
         ]
       },
@@ -237,11 +237,11 @@
         "adj_mean": 16.06,
         "ci95_edge": [
           -0.59,
-          3.55
+          3.54
         ],
         "ci95_mean": [
           14.32,
-          18.46
+          18.45
         ]
       },
       {
@@ -253,12 +253,12 @@
         "adj_edge": 1.38,
         "adj_mean": 16.28,
         "ci95_edge": [
-          -1.96,
-          4.77
+          -1.97,
+          4.75
         ],
         "ci95_mean": [
           12.94,
-          19.67
+          19.66
         ]
       },
       {
@@ -282,17 +282,17 @@
         "key": "no_caucus",
         "label": "No caucus",
         "n": 212,
-        "raw_mean": 13.69,
+        "raw_mean": 13.7,
         "raw_median": 13.86,
-        "adj_edge": -0.56,
+        "adj_edge": -0.55,
         "adj_mean": 14.35,
         "ci95_edge": [
           -1.39,
           0.13
         ],
         "ci95_mean": [
-          13.51,
-          15.03
+          13.52,
+          15.04
         ]
       },
       {
@@ -302,7 +302,7 @@
         "raw_mean": 15.72,
         "raw_median": 14.23,
         "adj_edge": -0.36,
-        "adj_mean": 14.54,
+        "adj_mean": 14.55,
         "ci95_edge": [
           -1.94,
           1.14
@@ -325,7 +325,7 @@
           1.33
         ],
         "ci95_mean": [
-          12.37,
+          12.38,
           16.24
         ]
       }
@@ -337,15 +337,15 @@
     "n": 6,
     "raw_mean": 17.2,
     "raw_median": 16.4,
-    "adj_edge": 1.89,
+    "adj_edge": 1.88,
     "adj_mean": 16.79,
     "ci95_edge": [
       -1.88,
-      5.82
+      5.8
     ],
     "ci95_mean": [
-      13.03,
-      20.72
+      13.02,
+      20.71
     ]
   },
   "senate_nov4_vs_live": [
@@ -361,8 +361,8 @@
       "state": "TX",
       "candidate": "James Talarico",
       "early": 7.4,
-      "live": 6.13,
-      "delta": -1.27,
+      "live": 6.12,
+      "delta": -1.28,
       "is_prog": false
     },
     {
@@ -417,8 +417,8 @@
       "state": "AK",
       "candidate": "Mary Peltola*",
       "early": -3.66,
-      "live": 0.47,
-      "delta": 4.13,
+      "live": 0.46,
+      "delta": 4.12,
       "is_prog": false
     },
     {
@@ -441,8 +441,8 @@
       "state": "MN",
       "candidate": "Peggy Flanagan",
       "early": -1.8,
-      "live": -1.52,
-      "delta": 0.28,
+      "live": -1.51,
+      "delta": 0.29,
       "is_prog": true
     },
     {
@@ -515,11 +515,11 @@
     },
     "live": {
       "n": 36,
-      "r2": 0.443,
-      "record_beta": 2.952,
-      "record_p": 0.005,
-      "pivot_beta": -1.331,
-      "pivot_p": 0.5281
+      "r2": 0.442,
+      "record_beta": 2.947,
+      "record_p": 0.0051,
+      "pivot_beta": -1.339,
+      "pivot_p": 0.5256
     }
   }
 }
