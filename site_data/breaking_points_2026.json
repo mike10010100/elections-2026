@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T16:00:01.270890-05:00",
+  "fetched_at": "2026-12-10T17:00:01.807502-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -176,8 +176,8 @@
         "county_label": "Ellis, TX (DFW southern hyperscale hub)",
         "state": "TX",
         "actual_top26_shift_pts": 26.68,
-        "expected_demographic_state_shift_pts": 19.77,
-        "residual_overperformance_pts": 6.91,
+        "expected_demographic_state_shift_pts": 19.76,
+        "residual_overperformance_pts": 6.92,
         "demographics": {
           "hisp_pct": 26.9,
           "blk_pct": 12.2,
@@ -215,8 +215,8 @@
         "county_label": "Loudoun, VA (World #1 Data Center Hub)",
         "state": "VA",
         "actual_top26_shift_pts": 21.92,
-        "expected_demographic_state_shift_pts": 16.91,
-        "residual_overperformance_pts": 5.01,
+        "expected_demographic_state_shift_pts": 16.9,
+        "residual_overperformance_pts": 5.02,
         "demographics": {
           "hisp_pct": 13.9,
           "blk_pct": 8.1,
@@ -228,8 +228,8 @@
         "county_label": "Prince William, VA (PW Digital Gateway controversy)",
         "state": "VA",
         "actual_top26_shift_pts": 25.34,
-        "expected_demographic_state_shift_pts": 21.7,
-        "residual_overperformance_pts": 3.64,
+        "expected_demographic_state_shift_pts": 21.69,
+        "residual_overperformance_pts": 3.65,
         "demographics": {
           "hisp_pct": 24.5,
           "blk_pct": 22.2,
@@ -241,8 +241,8 @@
         "county_label": "Spotsylvania, VA (Hyperscale zoning battles)",
         "state": "VA",
         "actual_top26_shift_pts": 20.49,
-        "expected_demographic_state_shift_pts": 17.43,
-        "residual_overperformance_pts": 3.06,
+        "expected_demographic_state_shift_pts": 17.42,
+        "residual_overperformance_pts": 3.07,
         "demographics": {
           "hisp_pct": 10.7,
           "blk_pct": 17.5,
@@ -293,8 +293,8 @@
         "county_label": "Pinal, AZ (Casa Grande / Eloy mega-corridor)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.28,
-        "expected_demographic_state_shift_pts": 19.4,
-        "residual_overperformance_pts": -0.12,
+        "expected_demographic_state_shift_pts": 19.39,
+        "residual_overperformance_pts": -0.11,
         "demographics": {
           "hisp_pct": 30.7,
           "blk_pct": 5.4,
@@ -319,8 +319,8 @@
         "county_label": "Maricopa, AZ (Phoenix/Mesa hyperscale hub)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.82,
-        "expected_demographic_state_shift_pts": 20.2,
-        "residual_overperformance_pts": -0.38,
+        "expected_demographic_state_shift_pts": 20.19,
+        "residual_overperformance_pts": -0.37,
         "demographics": {
           "hisp_pct": 31.4,
           "blk_pct": 6.4,
@@ -406,8 +406,8 @@
           "n": 3112,
           "mean": 13.32,
           "median": 14.09,
-          "stdev": 8.87,
-          "pct_shifting_dem": 94.8
+          "stdev": 8.86,
+          "pct_shifting_dem": 94.9
         },
         "us_senate_2024_to_2026": {
           "n": 2240,
@@ -418,23 +418,23 @@
         },
         "us_house_2024_to_2026": {
           "n": 3099,
-          "mean": 11.87,
-          "median": 11.39,
+          "mean": 11.88,
+          "median": 11.4,
           "stdev": 7.64,
           "pct_shifting_dem": 96.4
         },
         "governor_2024_to_2026": {
           "n": 2150,
-          "mean": 12.19,
+          "mean": 12.2,
           "median": 11.51,
-          "stdev": 10.56,
-          "pct_shifting_dem": 90.9
+          "stdev": 10.55,
+          "pct_shifting_dem": 91.0
         },
         "attorney_general_2024_to_2026": {
           "n": 1813,
-          "mean": 10.33,
+          "mean": 10.34,
           "median": 9.4,
-          "stdev": 7.2,
+          "stdev": 7.19,
           "pct_shifting_dem": 96.9
         }
       }
@@ -632,7 +632,7 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 1051,
-          "mean": 12.68,
+          "mean": 12.69,
           "median": 13.67,
           "stdev": 7.32,
           "pct_shifting_dem": 96.3
@@ -647,7 +647,7 @@
         "us_house_2024_to_2026": {
           "n": 1050,
           "mean": 11.46,
-          "median": 11.12,
+          "median": 11.13,
           "stdev": 6.95,
           "pct_shifting_dem": 96.5
         },
@@ -660,9 +660,9 @@
         },
         "attorney_general_2024_to_2026": {
           "n": 492,
-          "mean": 7.55,
+          "mean": 7.56,
           "median": 7.24,
-          "stdev": 5.18,
+          "stdev": 5.17,
           "pct_shifting_dem": 94.9
         }
       }
@@ -689,9 +689,9 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 181,
-          "mean": 11.25,
+          "mean": 11.26,
           "median": 12.48,
-          "stdev": 10.77,
+          "stdev": 10.76,
           "pct_shifting_dem": 93.4
         },
         "us_senate_2024_to_2026": {
@@ -703,23 +703,23 @@
         },
         "us_house_2024_to_2026": {
           "n": 179,
-          "mean": 12.55,
-          "median": 11.74,
+          "mean": 12.56,
+          "median": 11.75,
           "stdev": 7.69,
           "pct_shifting_dem": 97.2
         },
         "governor_2024_to_2026": {
           "n": 124,
-          "mean": 8.02,
+          "mean": 8.04,
           "median": 8.28,
           "stdev": 12.97,
           "pct_shifting_dem": 85.5
         },
         "attorney_general_2024_to_2026": {
           "n": 108,
-          "mean": 7.9,
+          "mean": 7.92,
           "median": 6.89,
-          "stdev": 5.68,
+          "stdev": 5.66,
           "pct_shifting_dem": 95.4
         }
       }
@@ -847,7 +847,7 @@
       },
       "us_house_vs_state_ag_shift": {
         "n_counties": 1801,
-        "pearson_r": 0.6998
+        "pearson_r": 0.6993
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,
