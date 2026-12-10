@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T14:00:01.685493-05:00",
+  "fetched_at": "2026-12-10T16:00:01.270890-05:00",
   "description": "Empirical test of the 'Disjoint Breaking Points & Jump Discontinuity (Bitch Eating Crackers)' hypothesis in the 2026 U.S. Midterm Elections, combining national exit/issue polling with 3,143-county cross-ballot shift data.",
   "pca_decomposition": {
     "high_swing_counties_demographic_pca": {
@@ -176,8 +176,8 @@
         "county_label": "Ellis, TX (DFW southern hyperscale hub)",
         "state": "TX",
         "actual_top26_shift_pts": 26.68,
-        "expected_demographic_state_shift_pts": 19.76,
-        "residual_overperformance_pts": 6.92,
+        "expected_demographic_state_shift_pts": 19.77,
+        "residual_overperformance_pts": 6.91,
         "demographics": {
           "hisp_pct": 26.9,
           "blk_pct": 12.2,
@@ -189,8 +189,8 @@
         "county_label": "Pecos, TX (West TX data center/water battle)",
         "state": "TX",
         "actual_top26_shift_pts": 35.66,
-        "expected_demographic_state_shift_pts": 28.86,
-        "residual_overperformance_pts": 6.8,
+        "expected_demographic_state_shift_pts": 28.87,
+        "residual_overperformance_pts": 6.79,
         "demographics": {
           "hisp_pct": 69.0,
           "blk_pct": 4.5,
@@ -215,8 +215,8 @@
         "county_label": "Loudoun, VA (World #1 Data Center Hub)",
         "state": "VA",
         "actual_top26_shift_pts": 21.92,
-        "expected_demographic_state_shift_pts": 16.9,
-        "residual_overperformance_pts": 5.02,
+        "expected_demographic_state_shift_pts": 16.91,
+        "residual_overperformance_pts": 5.01,
         "demographics": {
           "hisp_pct": 13.9,
           "blk_pct": 8.1,
@@ -228,8 +228,8 @@
         "county_label": "Prince William, VA (PW Digital Gateway controversy)",
         "state": "VA",
         "actual_top26_shift_pts": 25.34,
-        "expected_demographic_state_shift_pts": 21.69,
-        "residual_overperformance_pts": 3.65,
+        "expected_demographic_state_shift_pts": 21.7,
+        "residual_overperformance_pts": 3.64,
         "demographics": {
           "hisp_pct": 24.5,
           "blk_pct": 22.2,
@@ -319,8 +319,8 @@
         "county_label": "Maricopa, AZ (Phoenix/Mesa hyperscale hub)",
         "state": "AZ",
         "actual_top26_shift_pts": 19.82,
-        "expected_demographic_state_shift_pts": 20.19,
-        "residual_overperformance_pts": -0.37,
+        "expected_demographic_state_shift_pts": 20.2,
+        "residual_overperformance_pts": -0.38,
         "demographics": {
           "hisp_pct": 31.4,
           "blk_pct": 6.4,
@@ -404,7 +404,7 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 3112,
-          "mean": 13.31,
+          "mean": 13.32,
           "median": 14.09,
           "stdev": 8.87,
           "pct_shifting_dem": 94.8
@@ -413,21 +413,21 @@
           "n": 2240,
           "mean": 14.43,
           "median": 14.99,
-          "stdev": 8.02,
+          "stdev": 8.01,
           "pct_shifting_dem": 96.9
         },
         "us_house_2024_to_2026": {
           "n": 3099,
           "mean": 11.87,
           "median": 11.39,
-          "stdev": 7.65,
-          "pct_shifting_dem": 96.3
+          "stdev": 7.64,
+          "pct_shifting_dem": 96.4
         },
         "governor_2024_to_2026": {
           "n": 2150,
           "mean": 12.19,
           "median": 11.51,
-          "stdev": 10.57,
+          "stdev": 10.56,
           "pct_shifting_dem": 90.9
         },
         "attorney_general_2024_to_2026": {
@@ -520,28 +520,28 @@
           "n": 135,
           "mean": 17.85,
           "median": 17.88,
-          "stdev": 6.25,
+          "stdev": 6.24,
           "pct_shifting_dem": 100.0
         },
         "us_senate_2024_to_2026": {
           "n": 106,
-          "mean": 18.57,
+          "mean": 18.58,
           "median": 18.2,
-          "stdev": 6.02,
+          "stdev": 6.01,
           "pct_shifting_dem": 100.0
         },
         "us_house_2024_to_2026": {
           "n": 133,
-          "mean": 13.87,
+          "mean": 13.88,
           "median": 12.64,
-          "stdev": 8.09,
+          "stdev": 8.08,
           "pct_shifting_dem": 100.0
         },
         "governor_2024_to_2026": {
           "n": 127,
-          "mean": 14.76,
+          "mean": 14.77,
           "median": 15.11,
-          "stdev": 7.06,
+          "stdev": 7.04,
           "pct_shifting_dem": 96.9
         },
         "attorney_general_2024_to_2026": {
@@ -641,7 +641,7 @@
           "n": 697,
           "mean": 12.91,
           "median": 14.07,
-          "stdev": 6.86,
+          "stdev": 6.85,
           "pct_shifting_dem": 97.3
         },
         "us_house_2024_to_2026": {
@@ -649,13 +649,13 @@
           "mean": 11.46,
           "median": 11.12,
           "stdev": 6.95,
-          "pct_shifting_dem": 96.4
+          "pct_shifting_dem": 96.5
         },
         "governor_2024_to_2026": {
           "n": 648,
           "mean": 12.63,
           "median": 11.36,
-          "stdev": 10.66,
+          "stdev": 10.65,
           "pct_shifting_dem": 89.8
         },
         "attorney_general_2024_to_2026": {
@@ -691,28 +691,28 @@
           "n": 181,
           "mean": 11.25,
           "median": 12.48,
-          "stdev": 10.78,
+          "stdev": 10.77,
           "pct_shifting_dem": 93.4
         },
         "us_senate_2024_to_2026": {
           "n": 130,
-          "mean": 13.06,
+          "mean": 13.07,
           "median": 13.63,
-          "stdev": 9.23,
+          "stdev": 9.22,
           "pct_shifting_dem": 96.2
         },
         "us_house_2024_to_2026": {
           "n": 179,
           "mean": 12.55,
           "median": 11.74,
-          "stdev": 7.7,
+          "stdev": 7.69,
           "pct_shifting_dem": 97.2
         },
         "governor_2024_to_2026": {
           "n": 124,
           "mean": 8.02,
           "median": 8.28,
-          "stdev": 12.98,
+          "stdev": 12.97,
           "pct_shifting_dem": 85.5
         },
         "attorney_general_2024_to_2026": {
@@ -803,14 +803,14 @@
         },
         "top_of_ticket_2024_to_2026": {
           "n": 1626,
-          "mean": 13.86,
+          "mean": 13.87,
           "median": 14.43,
           "stdev": 6.9,
           "pct_shifting_dem": 96.2
         },
         "us_senate_2024_to_2026": {
           "n": 1180,
-          "mean": 14.42,
+          "mean": 14.43,
           "median": 15.02,
           "stdev": 6.68,
           "pct_shifting_dem": 97.2
@@ -820,7 +820,7 @@
           "mean": 10.97,
           "median": 10.56,
           "stdev": 7.03,
-          "pct_shifting_dem": 95.1
+          "pct_shifting_dem": 95.2
         },
         "governor_2024_to_2026": {
           "n": 1102,
@@ -851,7 +851,7 @@
       },
       "us_senate_vs_us_house_shift": {
         "n_counties": 2235,
-        "pearson_r": 0.6481
+        "pearson_r": 0.6476
       }
     },
     "statewide_downballot_executive_races": {

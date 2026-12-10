@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T14:00:01.685493-05:00",
+  "fetched_at": "2026-12-10T16:00:01.270890-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -234,14 +234,14 @@
         "raw_mean": 17.37,
         "raw_median": 15.76,
         "adj_edge": 1.15,
-        "adj_mean": 16.06,
+        "adj_mean": 16.07,
         "ci95_edge": [
           -0.59,
           3.54
         ],
         "ci95_mean": [
           14.32,
-          18.45
+          18.46
         ]
       },
       {
@@ -250,14 +250,14 @@
         "n": 7,
         "raw_mean": 16.3,
         "raw_median": 15.99,
-        "adj_edge": 1.38,
+        "adj_edge": 1.37,
         "adj_mean": 16.28,
         "ci95_edge": [
           -1.97,
           4.75
         ],
         "ci95_mean": [
-          12.94,
+          12.95,
           19.66
         ]
       },
@@ -265,10 +265,10 @@
         "key": "new_dems",
         "label": "New Dems",
         "n": 149,
-        "raw_mean": 16.35,
+        "raw_mean": 16.36,
         "raw_median": 14.99,
-        "adj_edge": 0.7,
-        "adj_mean": 15.6,
+        "adj_edge": 0.69,
+        "adj_mean": 15.61,
         "ci95_edge": [
           -0.06,
           1.51
@@ -285,48 +285,48 @@
         "raw_mean": 13.7,
         "raw_median": 13.86,
         "adj_edge": -0.55,
-        "adj_mean": 14.35,
+        "adj_mean": 14.36,
         "ci95_edge": [
           -1.39,
           0.13
         ],
         "ci95_mean": [
           13.52,
-          15.04
+          15.05
         ]
       },
       {
         "key": "cpc",
         "label": "CPC /\nprogressives",
         "n": 74,
-        "raw_mean": 15.72,
+        "raw_mean": 15.75,
         "raw_median": 14.23,
         "adj_edge": -0.36,
-        "adj_mean": 14.55,
+        "adj_mean": 14.56,
         "ci95_edge": [
           -1.94,
-          1.14
+          1.15
         ],
         "ci95_mean": [
-          12.96,
-          16.05
+          12.97,
+          16.06
         ]
       },
       {
         "key": "cpc_only",
         "label": "CPC-only\n(ex-New Dem)",
         "n": 45,
-        "raw_mean": 15.68,
+        "raw_mean": 15.7,
         "raw_median": 13.85,
-        "adj_edge": -0.72,
-        "adj_mean": 14.19,
+        "adj_edge": -0.71,
+        "adj_mean": 14.2,
         "ci95_edge": [
           -2.53,
           1.33
         ],
         "ci95_mean": [
           12.38,
-          16.24
+          16.25
         ]
       }
     ]
@@ -340,7 +340,7 @@
     "adj_edge": 1.88,
     "adj_mean": 16.79,
     "ci95_edge": [
-      -1.88,
+      -1.89,
       5.8
     ],
     "ci95_mean": [
