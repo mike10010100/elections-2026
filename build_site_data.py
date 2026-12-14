@@ -1006,6 +1006,20 @@ def build_all():
         elif off in ("Attorney General", "Secretary of State", "Treasurer", "Lieutenant Governor", "Controller", "Auditor", "Supreme Court"):
             statewide_exec_26.append(s)
 
+    # Deduplicate any district with both a jungle primary and a later runoff (e.g. LA-05, LA-06 Dec. 12 runoffs)
+    dedup_house = {}
+    for h in house_26:
+        dk = (h["state"], str(h.get("seat_number") or h.get("seat") or "1").lstrip("0") or "1")
+        prev = dedup_house.get(dk)
+        if prev is None:
+            dedup_house[dk] = h
+        else:
+            cur_rank = (1 if h.get("called") else 0, str(h.get("nyt_id") or "")[-10:])
+            prev_rank = (1 if prev.get("called") else 0, str(prev.get("nyt_id") or "")[-10:])
+            if cur_rank > prev_rank:
+                dedup_house[dk] = h
+    house_26 = list(dedup_house.values())
+
     senate_26.sort(key=lambda x: (x["called"], x["top_margin_pct"]))
     governor_26.sort(key=lambda x: (x["called"], x["top_margin_pct"]))
     house_26.sort(key=lambda x: (x["called"], x["top_margin_pct"]))

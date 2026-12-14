@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T13:00:01.959761-05:00",
+  "fetched_at": "2026-12-13T22:00:01.830341-05:00",
   "house_caucus_comparison_morris_benchmark": {
     "party_average_swing_vs_harris_2024": 14.3,
     "groups": [
@@ -90,8 +90,8 @@
       "senate_margin": -1.76,
       "pres_2024_margin": -22.01,
       "senate_shift_vs_2024": 20.25,
-      "state_house_mean_shift": 10.27,
-      "senate_minus_house_shift": 9.98,
+      "state_house_mean_shift": 13.38,
+      "senate_minus_house_shift": 6.87,
       "eevp": 100
     },
     "FL": {

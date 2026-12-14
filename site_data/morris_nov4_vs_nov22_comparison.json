@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T13:00:01.959761-05:00",
+  "fetched_at": "2026-12-13T22:00:01.830341-05:00",
   "morris_house_nov4": {
     "source_date": "2026-11-04",
     "n": 404,
@@ -417,8 +417,8 @@
       "state": "AK",
       "candidate": "Mary Peltola*",
       "early": -3.66,
-      "live": 0.48,
-      "delta": 4.14,
+      "live": 0.41,
+      "delta": 4.07,
       "is_prog": false
     },
     {
@@ -475,7 +475,7 @@
       "quadrant": "Committed Moderate (Mod Record + Mod Rhetoric)",
       "n_statewide": 10,
       "nov7_mean": 2.48,
-      "live_mean": 3.4,
+      "live_mean": 3.39,
       "nov7_beat_pct": 70.0,
       "live_beat_pct": 90.0
     },
@@ -483,7 +483,7 @@
       "quadrant": "Mainstream / Cross-Partisan Populist",
       "n_statewide": 15,
       "nov7_mean": 3.53,
-      "live_mean": 4.12,
+      "live_mean": 3.92,
       "nov7_beat_pct": 86.7,
       "live_beat_pct": 93.3
     },
@@ -515,11 +515,11 @@
     },
     "live": {
       "n": 36,
-      "r2": 0.44,
-      "record_beta": 2.944,
-      "record_p": 0.0051,
-      "pivot_beta": -1.403,
-      "pivot_p": 0.5085
+      "r2": 0.447,
+      "record_beta": 2.955,
+      "record_p": 0.0052,
+      "pivot_beta": -1.165,
+      "pivot_p": 0.5764
     }
   }
 }

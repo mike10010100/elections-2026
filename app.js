@@ -455,7 +455,7 @@
         });
 
     document.getElementById("last-updated-text").textContent =
-      `Snapshot: ${timeStr} · Auto-updating hourly · ${fmtInt(sc.civic_called_races)} called / ${fmtInt(sc.civic_uncalled_races)} uncalled · 2004–2026 normalized archive`;
+      `Snapshot: ${timeStr} · Final 2026 Archive · ${fmtInt(sc.civic_called_races)} called / ${fmtInt(sc.civic_uncalled_races)} uncalled · 2004–2026 normalized archive`;
     document.getElementById("global-races-pill").textContent =
       `${fmtInt(sc.civic_total_races)} Races · ${fmtInt(sc.counties_tracked)} Counties · 2004–2026`;
 
@@ -464,13 +464,15 @@
     const govUncalled = ov.governor_races.filter((r) => !r.called).length;
 
     document.getElementById("tab-badge-senate").textContent =
-      `35 (${senUncalled} uncalled)`;
+      senUncalled > 0 ? `35 (${senUncalled} uncalled)` : "35 (All called)";
     document.getElementById("tab-badge-house").textContent =
-      `435 (${houseUncalled} uncalled)`;
+      houseUncalled > 0 ? `435 (${houseUncalled} uncalled)` : "435 (All called)";
     document.getElementById("tab-badge-governor").textContent =
-      `36 (${govUncalled} uncalled)`;
+      govUncalled > 0 ? `36 (${govUncalled} uncalled)` : "36 (All called)";
     document.getElementById("tab-badge-close").textContent =
-      `${senUncalled + houseUncalled + govUncalled} uncalled`;
+      (senUncalled + houseUncalled + govUncalled) > 0
+        ? `${senUncalled + houseUncalled + govUncalled} uncalled`
+        : "All called";
     document.getElementById("tab-badge-measures").textContent =
       `${ov.measures_races.length} statewide`;
     document.getElementById("tab-badge-all").textContent =
@@ -617,9 +619,13 @@
       rightSeatsEl.textContent = gopLead;
       leftSubEl.textContent = `Leading in ${demLead} uncalled federal/gov races`;
       rightSubEl.textContent = `Leading in ${gopLead} uncalled federal/gov races`;
-      titleEl.textContent = `TOO CLOSE TO CALL (${uncalledAll.length} UNCALLED FEDERAL & GOVERNOR RACES)`;
-      majLabelEl.textContent = `2 U.S. Senate · 75 U.S. House · 2 Governor races still awaiting final race calls`;
-      popVoteEl.textContent = "Closest right now: MS Senate (43 votes, 0.01%) · AZ-02 (86 votes, 0.03%) · NC-05 (99 votes, 0.04%)";
+      titleEl.textContent = uncalledAll.length > 0
+        ? `TOO CLOSE TO CALL (${uncalledAll.length} UNCALLED FEDERAL & GOVERNOR RACES)`
+        : "FINAL 2026 ARCHIVE (ALL 506 FEDERAL & GOVERNOR RACES CALLED)";
+      majLabelEl.textContent = uncalledAll.length > 0
+        ? `${ov.senate_races.filter((r) => !r.called).length} U.S. Senate · ${ov.house_races.filter((r) => !r.called).length} U.S. House · ${ov.governor_races.filter((r) => !r.called).length} Governor races awaiting final calls`
+        : "All 35 U.S. Senate · 435 U.S. House · 36 Governor races officially decided";
+      popVoteEl.textContent = "Closest final House races: NC-03 (Smith +258v, 0.11%) · MN-01 (Johnson +317v, 0.10%) · NC-05 (Hubbard +330v, 0.12%) · TN-04 (Broderick +361v, 0.19%)";
 
       track.innerHTML = `
         <div class="seat-seg seg-dem-lead" style="width:${pct(demLead)}"></div>
@@ -2746,7 +2752,7 @@
             <h2>1. Statewide Legal &amp; Ballot-Math Case Studies: Mississippi Plurality Call vs. Alaska RCV</h2>
             <p class="section-sub">Statutory election rules, late-arriving absentee/affidavit ballot splits, and Round 1 outright majority outcomes.</p>
           </div>
-          <span class="stat-pill">Live Updated · Hourly Feed</span>
+          <span class="stat-pill">Final 2026 Archive</span>
         </div>
 
         <div class="analysis-grid-2">
@@ -3045,7 +3051,7 @@
             <div class="chart-card">
               <div class="chart-card-title">${title}</div>
               <a href="assets/${file}" target="_blank" rel="noopener">
-                <img src="assets/${file}?v=20261122b" alt="${title}" loading="lazy" />
+                <img src="assets/${file}?v=20261213a" alt="${title}" loading="lazy" />
               </a>
             </div>`
             )
